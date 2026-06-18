@@ -1,0 +1,37 @@
+name: medimate
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.3
+  http: ^1.2.1
+  lottie: ^3.1.2
+  material_symbols_icons: ^4.2815.0
+  flutter_local_notifications: ^19.4.0
+  timezone: ^0.10.1
+  permission_handler: ^12.0.1
+  fl_chart: ^1.0.0
+  percent_indicator: ^4.2.3
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/images/welcome_bg.png
+    - assets/images/pill_logo.png
+    - assets/images/pill.png
+  uses-material-design: true
